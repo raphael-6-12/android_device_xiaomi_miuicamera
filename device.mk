@@ -18,6 +18,7 @@ PRODUCT_COPY_FILES += \
 # JNI libraries MiuiCamera loads by name (see configs/public.libraries-xiaomi.txt)
 PRODUCT_PACKAGES += \
     libcamera_algoup_jni.xiaomi \
+    libmiaqshim \
     libcamera_mianode_jni.xiaomi
 
 # Soong namespaces
