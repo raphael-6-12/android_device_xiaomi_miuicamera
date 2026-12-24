@@ -7,19 +7,33 @@
 soong_namespace {
 }
 
+// raphael's MIUI 12.5 algorithm JNI (V12.5.6.0.RFKCNXM system/lib64), the
+// match for raphael's libmialgoengine.so.
 cc_prebuilt_library_shared {
-    name: "libcamera_algoup_jni.xiaomi",
+    name: "libcom.xiaomi.camera.algojni",
     owner: "xiaomi",
     strip: {
         none: true,
     },
     target: {
         android_arm64: {
-            srcs: ["proprietary/system/lib64/libcamera_algoup_jni.xiaomi.so"],
+            srcs: ["proprietary/system/lib64/libcom.xiaomi.camera.algojni.so"],
         },
     },
     compile_multilib: "64",
     check_elf_files: false,
+}
+
+cc_library_shared {
+    name: "libcamera_algoup_jni.xiaomi",
+    srcs: ["shims/algoup_jni_wrapper.c"],
+    header_libs: ["jni_headers"],
+    shared_libs: [
+        "libcom.xiaomi.camera.algojni",
+        "liblog",
+        "libvndksupport",
+    ],
+    compile_multilib: "64",
 }
 
 cc_prebuilt_library_shared {
@@ -35,4 +49,17 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     check_elf_files: false,
+}
+
+cc_library_shared {
+    name: "libmiaqshim",
+    srcs: ["shims/mia_queue_shim.c"],
+    shared_libs: [
+        "libhardware",
+        "liblog",
+        "libnativewindow",
+    ],
+    header_libs: ["libnativebase_headers", "libsystem_headers"],
+    compile_multilib: "64",
+    vendor: true,
 }
