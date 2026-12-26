@@ -25,6 +25,7 @@
 /vendor/lib(64)?/libhvx_interface\.so                                                                   u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libVDSuperPhotoAPI\.so                                                                 u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_bodyslim\.so                                                                u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libarcsoft_bodysliO\.so                                                                u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_beautyshot\.so                                                              u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libVDDualCameraClearShot\.so                                                           u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_low_light_hdr\.so                                                           u:object_r:same_process_hal_file:s0
@@ -32,6 +33,7 @@
 /vendor/lib(64)?/libarcsoft_dualcam_refocus\.so                                                         u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_portrait_lighting\.so                                                       u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_high_dynamic_range\.so                                                      u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libarcsoft_high_dynamic_rangO\.so                                                      u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_high_dynamic_range_v5\.so                                                   u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_portrait_lighting_c\.so                                                     u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libarcsoft_dualcam_refocus_front\.so                                                   u:object_r:same_process_hal_file:s0
