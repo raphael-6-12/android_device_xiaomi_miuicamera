@@ -23,3 +23,11 @@ allow platform_app rootfs:dir { open read };
 # Properties
 get_prop(platform_app, vendor_audio_prop)
 get_prop(platform_app, vendor_display_prop)
+
+# Power hints (launch and capture boosts)
+hal_client_domain(platform_app, hal_power)
+
+# It asks for the AIDL MiSys service, which this device does not have (the
+# HIDL one above is used), and stats /data/local/tmp for debug overrides
+dontaudit platform_app default_android_service:service_manager find;
+dontaudit platform_app shell_data_file:dir getattr;
